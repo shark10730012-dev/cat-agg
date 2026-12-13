@@ -27,3 +27,22 @@ addToCartButton.addEventListener("click", () => {
     toast.classList.remove("is-visible");
   }, 2800);
 });
+
+const catVideoFrame = document.querySelector(".cat-video-frame");
+const catVideo = catVideoFrame.querySelector("video");
+let videoFallbackTimeout;
+
+const showVideoFallback = () => {
+  catVideoFrame.classList.add("is-fallback");
+};
+
+catVideo.addEventListener("error", showVideoFallback);
+catVideo.addEventListener("loadeddata", () => {
+  window.clearTimeout(videoFallbackTimeout);
+  catVideoFrame.classList.remove("is-fallback");
+});
+videoFallbackTimeout = window.setTimeout(() => {
+  if (catVideo.readyState === 0 && catVideo.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+    showVideoFallback();
+  }
+}, 8000);

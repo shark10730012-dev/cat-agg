@@ -363,6 +363,180 @@ p {
   to { transform: translateX(-50%); }
 }
 
+.cat-video-section {
+  padding: 82px 0 86px;
+  background: #f7f5ed;
+}
+
+.video-heading {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.video-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.video-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+
+.video-heading h2 span {
+  color: var(--rust);
+}
+
+.video-heading > p {
+  margin: 0 0 3px;
+  color: #707366;
+  font-size: 10px;
+  line-height: 1.9;
+  text-align: right;
+}
+
+.cat-video-frame {
+  height: min(55vw, 620px);
+  min-height: 390px;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: #d3d0c4;
+}
+
+.cat-video-frame video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.video-fallback-still {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  display: none;
+  object-fit: cover;
+}
+
+.cat-video-frame.is-fallback video {
+  display: none;
+}
+
+.cat-video-frame.is-fallback .video-fallback-still {
+  display: block;
+  animation: cat-watch-motion 8s ease-in-out infinite alternate;
+}
+
+.cat-video-frame.is-fallback .video-egg-tray {
+  animation: egg-inspection-motion 3s ease-in-out infinite alternate;
+}
+
+.video-fallback-message {
+  display: none;
+}
+
+.cat-video-frame.is-fallback .video-fallback-message {
+  margin: 0;
+  padding: 7px 10px;
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  display: block;
+  background: #fbf9f3e8;
+  color: #626357;
+  font-size: 9px;
+}
+
+@keyframes cat-watch-motion {
+  from { transform: scale(1); }
+  to { transform: scale(1.055); }
+}
+
+@keyframes egg-inspection-motion {
+  from { translate: 0 0; }
+  to { translate: 0 -7px; }
+}
+
+.cat-video-frame figcaption {
+  position: absolute;
+  right: 14px;
+  bottom: 10px;
+  z-index: 2;
+  padding: 5px 8px;
+  background: #fbf9f3e8;
+  color: #626357;
+  font-size: 8px;
+}
+
+.cat-video-frame figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.video-egg-tray {
+  width: 270px;
+  padding: 12px 12px 8px;
+  position: absolute;
+  right: 7%;
+  bottom: 58px;
+  z-index: 1;
+  border: 1px solid #a68b66;
+  border-radius: 6px 6px 11px 11px;
+  background: #c6ad86ed;
+  box-shadow: 0 10px 24px #2621174a;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+  transform: rotate(-2deg);
+  pointer-events: none;
+}
+
+.video-egg {
+  aspect-ratio: .82;
+  border-radius: 50% 50% 46% 46%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(115deg, #fffdf2 6%, #e8dcc5 100%);
+  box-shadow: inset -3px -2px 3px #b2a1835c, 0 2px 3px #4e3e292b;
+}
+
+.video-egg i {
+  width: 19px;
+  height: 19px;
+  border: 1px solid #dfd6c3;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fbf8ef;
+  font-size: 10px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.video-egg-tray b {
+  grid-column: 1 / -1;
+  color: #fff9eb;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+.video-note {
+  margin: 11px 0 0;
+  color: #929084;
+  font-size: 9px;
+  text-align: right;
+}
+
 .section-wrap {
   max-width: 1260px;
   margin: 0 auto;
@@ -1290,6 +1464,15 @@ p {
     height: 410px;
   }
 
+  .cat-video-section {
+    padding: 66px 0 70px;
+  }
+
+  .cat-video-frame {
+    height: 48vw;
+    min-height: 340px;
+  }
+
   .section-wrap {
     padding-right: 5%;
     padding-left: 5%;
@@ -1435,6 +1618,56 @@ p {
 
   .ticker {
     height: 40px;
+  }
+
+  .cat-video-section {
+    padding: 58px 0 62px;
+  }
+
+  .video-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .video-heading h2 {
+    font-size: 25px;
+    line-height: 1.55;
+  }
+
+  .video-heading > p {
+    text-align: left;
+  }
+
+  .cat-video-frame {
+    height: 290px;
+    min-height: 0;
+  }
+
+  .video-egg-tray {
+    width: 205px;
+    padding: 9px 9px 6px;
+    right: 50%;
+    bottom: 52px;
+    gap: 5px;
+    transform: translateX(50%) rotate(-2deg);
+  }
+
+  .video-egg i {
+    width: 16px;
+    height: 16px;
+    font-size: 8px;
+  }
+
+  .cat-video-frame figcaption {
+    right: 5px;
+    bottom: 4px;
+    font-size: 7px;
+  }
+
+  .video-note {
+    line-height: 1.7;
+    text-align: left;
   }
 
   .about {
