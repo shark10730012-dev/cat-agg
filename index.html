@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -23,6 +23,9 @@
     <nav class="main-nav" aria-label="主要導覽">
       <a href="#process">選蛋流程</a>
       <a href="#crew">認識店員</a>
+      <a href="#reviews">客人評價</a>
+      <a href="#calendar">工作日曆</a>
+      <a href="#trips">遠旅相簿</a>
       <a href="#eggs">今日鮮蛋</a>
     </nav>
     <a class="header-cta" href="#eggs">帶好蛋回家 <span aria-hidden="true">↗</span></a>
@@ -130,6 +133,87 @@
           </article>
         </div>
         <p class="gallery-footnote"><span>✳</span> 店員們只負責監督，雞蛋請由人類安心享用。</p>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">KIND WORDS FROM OUR CUSTOMERS</p>
+          <h2>每一份回饋，<br>都是原野<span>繼續努力的理由。</span></h2>
+          <p>看看大家喜歡什麼，也聽聽我們還能做得更好的地方。</p>
+        </div>
+        <p class="sample-disclaimer">以下為版型示意評價與星等，非真實購買心得；正式公開前請替換為已取得顧客同意的真實回饋。</p>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="示意評價：5 顆星">★★★★★</span><span class="review-rating">5.0</span></div>
+            <span class="review-tag">購買評價・示意</span>
+            <p class="review-quote">「蛋盒整理得很仔細，早餐煎起來很方便。店員貓咪也太可愛了！」</p>
+            <div class="review-details"><p><strong>喜歡的地方</strong>包裝完整、店員親切</p><p><strong>還可更好</strong>希望能增加大份量選擇</p></div>
+            <span class="review-customer">顧客回饋範例 A</span>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="示意評價：4 顆星">★★★★<span class="empty-star">★</span></span><span class="review-rating">4.0</span></div>
+            <span class="review-tag">購買評價・示意</span>
+            <p class="review-quote">「雞蛋新鮮，貓掌標籤很有記憶點。下班後如果也能買到就更好了。」</p>
+            <div class="review-details"><p><strong>喜歡的地方</strong>新鮮、包裝有特色</p><p><strong>還可更好</strong>期待延長部分營業時段</p></div>
+            <span class="review-customer">顧客回饋範例 B</span>
+          </article>
+          <article class="review-card">
+            <div class="review-topline"><span class="review-stars" aria-label="示意評價：5 顆星">★★★★★</span><span class="review-rating">5.0</span></div>
+            <span class="review-tag">購買評價・示意</span>
+            <p class="review-quote">「買蛋還能集貓掌點數很有趣，期待集滿之後和貓咪店員玩遊戲。」</p>
+            <div class="review-details"><p><strong>喜歡的地方</strong>集點有趣、店內氣氛舒服</p><p><strong>還可更好</strong>希望多分享店員日常</p></div>
+            <span class="review-customer">顧客回饋範例 C</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="calendar-section" id="calendar">
+      <div class="section-wrap">
+        <div class="calendar-heading">
+          <div>
+            <p class="eyebrow">WEEKLY SHOP CALENDAR</p>
+            <h2>原野每週營業日曆</h2>
+          </div>
+          <p>每週一、二公休，<br>週三至週日營業。</p>
+        </div>
+        <div class="week-grid" aria-label="每週營業日曆">
+          <article class="week-day closed"><span>MON</span><h3>週一</h3><p>公休</p><span class="day-mark">休息日</span></article>
+          <article class="week-day closed"><span>TUE</span><h3>週二</h3><p>公休</p><span class="day-mark">休息日</span></article>
+          <article class="week-day"><span>WED</span><h3>週三</h3><p>營業</p><span class="day-mark">歡迎來店</span></article>
+          <article class="week-day"><span>THU</span><h3>週四</h3><p>營業</p><span class="day-mark">歡迎來店</span></article>
+          <article class="week-day"><span>FRI</span><h3>週五</h3><p>營業</p><span class="day-mark">歡迎來店</span></article>
+          <article class="week-day"><span>SAT</span><h3>週六</h3><p>營業</p><span class="day-mark">歡迎來店</span></article>
+          <article class="week-day"><span>SUN</span><h3>週日</h3><p>營業</p><span class="day-mark">歡迎來店</span></article>
+        </div>
+        <p class="calendar-note">實際營業時間及臨時異動，請以原野最新公告為準。</p>
+      </div>
+    </section>
+
+    <section class="trips-section" id="trips">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">LITTLE PAWS, BIG JOURNEYS</p>
+          <h2>貓咪店員的<span>遠旅日記。</span></h2>
+          <p>店員們出門探險的相簿位置，等著放進原野自己的旅行故事。</p>
+        </div>
+        <p class="sample-disclaimer">以下照片為相簿版型示意圖，並非原野店員實拍；可替換成店家過往旅遊照片。</p>
+        <div class="trip-gallery">
+          <figure class="trip-card">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="貓咪旅行相簿示意：山城散步" loading="lazy">
+            <figcaption><span>旅程 01</span><strong>山城慢慢走</strong><small>遠旅照片示意</small></figcaption>
+          </figure>
+          <figure class="trip-card trip-card-raised">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="貓咪旅行相簿示意：在窗邊休息" loading="lazy">
+            <figcaption><span>旅程 02</span><strong>窗邊看風景</strong><small>遠旅照片示意</small></figcaption>
+          </figure>
+          <figure class="trip-card">
+            <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="貓咪旅行相簿示意：旅途中的新朋友" loading="lazy">
+            <figcaption><span>旅程 03</span><strong>遇見新朋友</strong><small>遠旅照片示意</small></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 

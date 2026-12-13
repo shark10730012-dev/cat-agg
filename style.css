@@ -21,7 +21,7 @@ body {
   margin: 0;
   background: var(--paper-light);
   color: var(--ink);
-  font-family: "Noto Sans TC", sans-serif;
+  font-family: "M PLUS Rounded 1c", "Noto Sans TC", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -65,12 +65,12 @@ button {
   display: grid;
   place-items: center;
   color: var(--green-dark);
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 19px;
 }
 
 .brand-name {
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 19px;
   font-weight: 700;
   letter-spacing: .12em;
@@ -182,7 +182,7 @@ p {
 
 .hero h1 {
   margin-bottom: 23px;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: clamp(42px, 5vw, 65px);
   font-weight: 500;
   letter-spacing: .045em;
@@ -267,7 +267,7 @@ p {
 .hero-note p {
   margin: 0;
   color: #75776b;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 10px;
   letter-spacing: .05em;
 }
@@ -302,7 +302,7 @@ p {
   bottom: 23px;
   z-index: 1;
   color: white;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 11px;
   letter-spacing: .12em;
 }
@@ -414,7 +414,7 @@ p {
 .section-heading h2,
 .visit-copy h2 {
   margin-bottom: 22px;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: clamp(29px, 3.3vw, 41px);
   font-weight: 500;
   letter-spacing: .025em;
@@ -447,7 +447,7 @@ p {
 .about-signature {
   margin-top: 43px;
   color: #6f7565;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 19px;
   letter-spacing: .16em;
 }
@@ -501,7 +501,7 @@ p {
   left: 20px;
   z-index: 1;
   color: white;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 15px;
   letter-spacing: .08em;
 }
@@ -530,7 +530,7 @@ p {
   display: grid;
   place-content: center;
   color: #fffaf0;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 12px;
   line-height: 1.4;
   text-align: center;
@@ -572,7 +572,7 @@ p {
   display: grid;
   place-items: center;
   color: var(--green-dark);
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 25px;
 }
 
@@ -588,7 +588,7 @@ p {
 
 .process-step h3 {
   margin: 0 0 6px;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 16px;
   font-weight: 600;
   letter-spacing: .05em;
@@ -704,7 +704,7 @@ p {
 
 .gallery-caption h3 {
   margin: 9px 0 0;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 20px;
   font-weight: 500;
   letter-spacing: .06em;
@@ -714,7 +714,7 @@ p {
 .gallery-footnote {
   margin: 24px 0 0;
   color: #77786d;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 10px;
   letter-spacing: .08em;
   text-align: center;
@@ -723,6 +723,265 @@ p {
 .gallery-footnote span {
   margin-right: 6px;
   color: var(--rust);
+}
+
+.reviews-section {
+  padding: 104px 0 96px;
+  background: var(--paper-light);
+}
+
+.reviews-section .section-heading {
+  margin-bottom: 20px;
+}
+
+.sample-disclaimer {
+  margin: 0 auto 34px;
+  color: #8d887a;
+  font-size: 9px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.review-card {
+  min-height: 263px;
+  padding: 22px 21px 19px;
+  border: 1px solid #e4dfd3;
+  display: flex;
+  flex-direction: column;
+  background: #fffefa;
+}
+
+.review-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.review-stars {
+  color: #b57d49;
+  font: 700 15px "DM Sans", sans-serif;
+  letter-spacing: .12em;
+}
+
+.empty-star {
+  color: #d7d0c3;
+}
+
+.review-rating {
+  color: #706e61;
+  font: 600 11px "DM Sans", sans-serif;
+}
+
+.review-tag {
+  width: max-content;
+  margin-top: 13px;
+  padding: 4px 8px;
+  background: #efede4;
+  color: #747568;
+  font-size: 8px;
+}
+
+.review-quote {
+  margin: 13px 0 14px;
+  color: #515247;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.review-details {
+  padding-top: 11px;
+  border-top: 1px solid #ece8de;
+}
+
+.review-details p {
+  margin: 0 0 5px;
+  color: #77786d;
+  font-size: 9px;
+  line-height: 1.7;
+}
+
+.review-details strong {
+  margin-right: 7px;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+.review-customer {
+  margin-top: auto;
+  padding-top: 10px;
+  color: #99968b;
+  font-size: 8px;
+  text-align: right;
+}
+
+.calendar-section {
+  padding: 82px 0 78px;
+  background: #eeece2;
+}
+
+.calendar-heading {
+  margin-bottom: 28px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.calendar-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.calendar-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+
+.calendar-heading > p {
+  margin: 0 0 3px;
+  color: #707366;
+  font-size: 10px;
+  line-height: 1.9;
+  text-align: right;
+}
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.week-day {
+  min-height: 145px;
+  padding: 17px 12px 13px;
+  border: 1px solid #dedacd;
+  background: #fbf9f3;
+  text-align: center;
+}
+
+.week-day > span:first-child {
+  color: #858779;
+  font: 600 8px "DM Sans", sans-serif;
+  letter-spacing: .13em;
+}
+
+.week-day h3 {
+  margin: 8px 0 4px;
+  color: #353a30;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.week-day p {
+  margin: 0;
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.week-day .day-mark {
+  margin-top: 9px;
+  display: block;
+  color: #969487;
+  font-size: 8px;
+}
+
+.week-day.closed {
+  border-color: #dfd6c9;
+  background: #e6e1d6;
+}
+
+.week-day.closed p,
+.week-day.closed .day-mark {
+  color: #9c7158;
+}
+
+.calendar-note {
+  margin: 15px 0 0;
+  color: #929084;
+  font-size: 9px;
+  text-align: right;
+}
+
+.trips-section {
+  padding: 100px 0 104px;
+  background: #f7f5ed;
+}
+
+.trips-section .section-heading {
+  margin-bottom: 19px;
+}
+
+.trips-section .section-heading h2 span {
+  color: var(--rust);
+}
+
+.trip-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+.trip-card {
+  height: 350px;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: #d0ccbf;
+}
+
+.trip-card-raised {
+  margin-top: 45px;
+}
+
+.trip-card::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, #1619148c);
+}
+
+.trip-card img {
+  filter: saturate(.78);
+  transition: transform .6s ease;
+}
+
+.trip-card:hover img {
+  transform: scale(1.04);
+}
+
+.trip-card figcaption {
+  position: absolute;
+  right: 18px;
+  bottom: 17px;
+  left: 18px;
+  z-index: 1;
+  color: white;
+}
+
+.trip-card figcaption span,
+.trip-card figcaption small {
+  display: block;
+  color: #e7d4be;
+  font: 500 8px "DM Sans", sans-serif;
+  letter-spacing: .1em;
+}
+
+.trip-card figcaption strong {
+  margin: 6px 0;
+  display: block;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: .04em;
 }
 
 .visit {
@@ -819,7 +1078,7 @@ p {
 .points-heading h3 {
   margin: 3px 0 0;
   color: var(--green-dark);
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: .04em;
@@ -929,7 +1188,7 @@ p {
   right: 15px;
   bottom: -27px;
   color: #73756a;
-  font-family: "Noto Serif TC", serif;
+  font-family: "M PLUS Rounded 1c", sans-serif;
   font-size: 10px;
   letter-spacing: .06em;
 }
@@ -939,7 +1198,7 @@ p {
   right: 20px;
   bottom: 10px;
   color: #e8e4d8;
-  font: 700 100px "Noto Serif TC", serif;
+  font: 700 100px "M PLUS Rounded 1c", sans-serif;
   line-height: 1;
   pointer-events: none;
 }
@@ -1015,6 +1274,11 @@ p {
     padding-left: 5%;
   }
 
+  .main-nav {
+    gap: 15px;
+    font-size: 10px;
+  }
+
   .hero {
     padding-right: 5%;
     padding-left: 5%;
@@ -1046,6 +1310,22 @@ p {
 
   .gallery-card-tall {
     height: 405px;
+  }
+
+  .review-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .week-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .trip-gallery {
+    gap: 14px;
+  }
+
+  .trip-card {
+    height: 300px;
   }
 
   .visit {
@@ -1109,6 +1389,7 @@ p {
     display: none;
     flex-direction: column;
     gap: 18px;
+    font-size: 12px;
     background: var(--paper-light);
   }
 
@@ -1261,6 +1542,82 @@ p {
 
   .gallery-footnote {
     line-height: 1.8;
+  }
+
+  .reviews-section,
+  .trips-section {
+    padding: 73px 0 68px;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .review-card {
+    min-height: unset;
+  }
+
+  .sample-disclaimer {
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  .calendar-section {
+    padding: 68px 0 62px;
+  }
+
+  .calendar-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .calendar-heading > p {
+    text-align: left;
+  }
+
+  .week-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .week-day {
+    min-height: 125px;
+  }
+
+  .calendar-note {
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  .trip-gallery {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .trip-card {
+    height: 245px;
+  }
+
+  .trip-card-raised {
+    margin-top: 40px;
+  }
+
+  .trip-card:last-child {
+    height: 230px;
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .trip-card figcaption {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+  }
+
+  .trip-card figcaption strong {
+    font-size: 15px;
   }
 
   .visit {
