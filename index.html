@@ -3,23 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f2e7">
-  <title>貓咪嚴選雞蛋｜一顆一顆，用喵的標準挑</title>
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="原野貓咪嚴選雞蛋，每一顆都經店長認真巡視，為日常早餐挑一份安心的新鮮。">
+  <title>原野｜貓咪嚴選雞蛋・好蛋，值得被喵認真挑</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="貓咪嚴選雞蛋首頁">
-      <span class="brand-mark" aria-hidden="true">🐾</span>
-      <span>貓咪嚴選<span class="brand-small">GOOD EGG, GOOD MEOW</span></span>
+    <a class="brand" href="#home" aria-label="原野首頁">
+      <span class="brand-mark" aria-hidden="true">原</span>
+      <span class="brand-name">原野<span class="brand-caption">GOOD EGGS, GOOD MEOW</span></span>
     </a>
     <button class="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="主要導覽">
-      <a href="#promise">嚴選堅持</a>
+      <a href="#process">選蛋流程</a>
       <a href="#crew">認識店員</a>
       <a href="#eggs">今日鮮蛋</a>
     </nav>
@@ -29,148 +31,159 @@
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-paw">✳</span> 每天新鮮・店長親自把關</p>
-        <h1>好蛋，值得<br>被<span class="highlight">喵</span>認真挑。</h1>
-        <p class="hero-description">每一顆雞蛋，都經過貓咪店長與夥伴們的仔細巡視。新鮮、安心、蛋黃漂亮——喵准了才上架！</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> 每天新鮮・店長親自把關</p>
+        <h1>好蛋，值得<br>被喵<span>認真挑。</span></h1>
+        <p class="hero-description">每一盒雞蛋，都先經原野店長仔細巡視。從外觀到新鮮度，喵准了才上架，讓每天的早餐都從一顆好蛋開始。</p>
         <div class="hero-actions">
           <a class="button button-dark" href="#eggs">看看今日嚴選 <span>→</span></a>
           <a class="text-link" href="#crew">認識挑蛋團隊 <span>↓</span></a>
         </div>
         <div class="hero-note">
-          <div class="avatar-stack" aria-hidden="true"><span>🐈</span><span>🐈‍⬛</span><span>🐱</span></div>
-          <p><strong>6 位認真店員</strong><br><span>今天也在努力喵喵檢查</span></p>
+          <span class="note-mark" aria-hidden="true">✳</span>
+          <p>新鮮到貨，店長<span>逐盒巡視中。</span></p>
         </div>
       </div>
-
-      <div class="hero-art" aria-label="貓咪店長守護著一籃新鮮雞蛋">
-        <div class="sun-disc"></div>
-        <span class="art-sparkle sparkle-one">✦</span>
-        <span class="art-sparkle sparkle-two">✳</span>
-        <span class="art-paw paw-one">🐾</span>
-        <div class="egg-crate">
-          <div class="eggs">
-            <span class="egg egg-one"></span><span class="egg egg-two"></span>
-            <span class="egg egg-three"></span><span class="egg egg-four"></span>
-            <span class="egg egg-five"></span><span class="egg egg-six"></span>
-          </div>
-          <div class="crate-front"><span>今日嚴選・新鮮直送</span></div>
-        </div>
-        <div class="cat-boss">
-          <div class="boss-ear ear-left"></div><div class="boss-ear ear-right"></div>
-          <div class="boss-face">
-            <span class="boss-eye eye-left"></span><span class="boss-eye eye-right"></span>
-            <span class="boss-nose"></span><span class="boss-mouth"></span>
-            <span class="whiskers whisker-left">≋</span><span class="whiskers whisker-right">≋</span>
-          </div>
-          <div class="boss-body"><span class="boss-bib">店長</span></div>
-          <span class="boss-tail"></span>
-        </div>
-        <div class="quality-stamp"><span>店長<br>認證</span><b>✓</b></div>
-        <div class="art-caption"><span class="caption-dot"></span> 本喵親自驗收中</div>
-      </div>
-      <div class="hero-paw-print paw-print-left" aria-hidden="true">🐾</div>
+      <figure class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&amp;fit=crop&amp;w=1800&amp;q=88" alt="原野店長，一隻在自然光裡認真巡視的橘貓" fetchpriority="high">
+        <figcaption><span>01</span> 原野店長・今日巡店中</figcaption>
+        <span class="photo-side-note">GOOD EGGS, GOOD DAYS</span>
+      </figure>
+      <span class="hero-index" aria-hidden="true">FRESH EGGS — CAT APPROVED</span>
     </section>
 
-    <div class="ticker" aria-label="品牌堅持">
+    <div class="ticker" aria-label="原野嚴選堅持">
       <div class="ticker-track">
-        <span>新鮮看得見</span><b>✳</b><span>店長親自挑</span><b>✳</b><span>每顆都安心</span><b>✳</b><span>好蛋喵喵來</span><b>✳</b>
-        <span>新鮮看得見</span><b>✳</b><span>店長親自挑</span><b>✳</b><span>每顆都安心</span><b>✳</b><span>好蛋喵喵來</span><b>✳</b>
+        <span>店長親自挑</span><b>✳</b><span>新鮮看得見</span><b>✳</b><span>每盒仔細檢查</span><b>✳</b><span>好蛋喵喵來</span><b>✳</b>
+        <span>店長親自挑</span><b>✳</b><span>新鮮看得見</span><b>✳</b><span>每盒仔細檢查</span><b>✳</b><span>好蛋喵喵來</span><b>✳</b>
       </div>
     </div>
 
-    <section class="promise section-wrap" id="promise">
-      <div class="section-heading">
-        <p class="eyebrow">OUR LITTLE PROMISE</p>
-        <h2>不是每顆蛋，都能<span class="highlight">過喵關</span></h2>
-        <p>從外觀、清潔到新鮮度，店長帶著夥伴逐一確認，才放心交到你手上。</p>
+    <section class="about section-wrap" id="promise">
+      <div class="about-photo">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="原野的貓咪店員正在專心巡視" loading="lazy">
+        <span class="image-label">CHECKED WITH CARE</span>
       </div>
-      <div class="promise-grid">
-        <article class="promise-card">
-          <span class="promise-icon icon-cream">🔎</span>
-          <span class="card-number">01 / 仔細看</span>
-          <h3>外觀逐顆檢查</h3>
-          <p>蛋殼完整、乾淨漂亮，任何小瑕疵都逃不過店長的眼睛。</p>
-          <span class="mini-paw" aria-hidden="true">🐾</span>
-        </article>
-        <article class="promise-card">
-          <span class="promise-icon icon-green">🌿</span>
-          <span class="card-number">02 / 用心選</span>
-          <h3>新鮮來源安心</h3>
-          <p>挑選來源清楚的新鮮雞蛋，讓每天的早餐都吃得安心又滿足。</p>
-          <span class="mini-paw" aria-hidden="true">🐾</span>
-        </article>
-        <article class="promise-card">
-          <span class="promise-icon icon-pink">🥚</span>
-          <span class="card-number">03 / 好好送</span>
-          <h3>妥善包裝送達</h3>
-          <p>每一盒細心安放、穩穩出發，讓好蛋平安抵達你的廚房。</p>
-          <span class="mini-paw" aria-hidden="true">🐾</span>
-        </article>
+      <div class="about-copy">
+        <p class="eyebrow">THE YUAN YE WAY</p>
+        <h2>不是每一盒蛋，<br>都能<span>過喵關。</span></h2>
+        <p>挑蛋這件事，原野從不馬虎。店長會先巡視外觀與狀態，再由夥伴們仔細整理、妥善包裝，讓好蛋安心出發。</p>
+        <p>我們相信，日常的好味道，從認真挑選開始。每一盒上架的雞蛋，都有原野店員們的用心把關。</p>
+        <a class="underlined-link" href="#eggs">看看今日嚴選 <span>↗</span></a>
+        <div class="about-signature">原野 <span>・</span> 喵准才上架</div>
       </div>
     </section>
 
-    <section class="crew-section" id="crew">
-      <div class="crew-inner section-wrap">
-        <div class="crew-heading">
-          <div>
-            <p class="eyebrow">THE MEOW TEAM</p>
-            <h2>六位店員，<span class="highlight">六種喵能力</span></h2>
+    <section class="process-section" id="process">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">FROM FARM TO YUAN YE</p>
+          <h2>每一顆蛋，都要走過<br><span>店長監督的三道關卡。</span></h2>
+          <p>仔細篩選、清潔整理，再蓋上原野專屬貓掌標籤。<br>店長全程在旁監工，喵准了才裝盒。</p>
+        </div>
+        <div class="process-layout">
+          <figure class="process-photo">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&amp;fit=crop&amp;w=1200&amp;q=88" alt="原野店長在自然光下專注觀察，象徵全程監督雞蛋整理流程" loading="lazy">
+            <figcaption><span>原野店長・監工中</span><b>認真看著每個步驟</b></figcaption>
+            <span class="supervisor-stamp">品質<br>監督</span>
+          </figure>
+          <div class="process-steps">
+            <article class="process-step">
+              <span class="step-number">01</span>
+              <span class="step-symbol" aria-hidden="true">⌕</span>
+              <div><h3>逐顆篩選</h3><p>仔細檢視蛋殼外觀與完整度，不合格的蛋不進入下一關。</p></div>
+            </article>
+            <article class="process-step">
+              <span class="step-number">02</span>
+              <span class="step-symbol step-water" aria-hidden="true">滴</span>
+              <div><h3>清潔整理</h3><p>依門市作業流程清潔蛋殼，整理乾淨後再逐顆確認。</p></div>
+            </article>
+            <article class="process-step">
+              <span class="step-number">03</span>
+              <span class="step-symbol step-paw" aria-hidden="true">🐾</span>
+              <div><h3>蓋上貓掌標籤</h3><p>每顆蛋都有一枚原野貓掌標籤，喵掌印記就是店長的認可。</p></div>
+            </article>
           </div>
-          <p>每位都有自己的專長，<br>合起來就是最可靠的挑蛋小隊。</p>
         </div>
-        <div class="crew-grid">
-          <article class="crew-card crew-peach">
-            <div class="cat-portrait"><span class="cat-emoji">🐱</span><span class="role-badge">店長</span></div>
-            <div class="crew-info"><div class="name-age"><h3>橘吉</h3><span>5 歲</span></div><p class="personality">自信・完美主義</p><p>眼光銳利，蛋殼有一點點不完美都不放過。</p></div>
-          </article>
-          <article class="crew-card crew-blue">
-            <div class="cat-portrait"><span class="cat-emoji">😺</span><span class="role-badge">新鮮巡查</span></div>
-            <div class="crew-info"><div class="name-age"><h3>米米</h3><span>3 歲</span></div><p class="personality">活潑・好奇心旺盛</p><p>每天第一個到店，負責巡視今日新鮮到貨。</p></div>
-          </article>
-          <article class="crew-card crew-lilac">
-            <div class="cat-portrait"><span class="cat-emoji">😸</span><span class="role-badge">品質檢查</span></div>
-            <div class="crew-info"><div class="name-age"><h3>麻糬</h3><span>7 歲</span></div><p class="personality">沉穩・觀察入微</p><p>最有經驗的前輩，安安靜靜把關每一個細節。</p></div>
-          </article>
-          <article class="crew-card crew-yellow">
-            <div class="cat-portrait"><span class="cat-emoji">😽</span><span class="role-badge">包裝小手</span></div>
-            <div class="crew-info"><div class="name-age"><h3>布丁</h3><span>2 歲</span></div><p class="personality">溫柔・細心體貼</p><p>包裝時輕手輕腳，最在意每顆蛋有沒有坐好。</p></div>
-          </article>
-          <article class="crew-card crew-green">
-            <div class="cat-portrait"><span class="cat-emoji">😼</span><span class="role-badge">試吃顧問</span></div>
-            <div class="crew-info"><div class="name-age"><h3>黑糖</h3><span>4 歲</span></div><p class="personality">挑剔・美食家</p><p>對好吃很有研究，專門推薦適合料理的好蛋。</p></div>
-          </article>
-          <article class="crew-card crew-pink">
-            <div class="cat-portrait"><span class="cat-emoji">😻</span><span class="role-badge">迎賓大使</span></div>
-            <div class="crew-info"><div class="name-age"><h3>奶茶</h3><span>1 歲</span></div><p class="personality">親人・元氣滿滿</p><p>負責用呼嚕聲迎接大家，讓買蛋也有好心情。</p></div>
-          </article>
-        </div>
+        <p class="process-note">實際清潔與供應方式依門市作業及商品標示為準。</p>
       </div>
     </section>
 
-    <section class="egg-section section-wrap" id="eggs">
-      <div class="egg-copy">
+    <section class="cats-section" id="crew">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">THE MEOW TEAM</p>
+          <h2>認真工作的店員，<br>有一雙<span>挑好蛋的眼睛。</span></h2>
+          <p>各有專長、各司其職，合起來就是原野最可靠的挑蛋小隊。</p>
+        </div>
+        <div class="cat-gallery">
+          <article class="gallery-card gallery-card-tall">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="橘吉店長，專注巡視今日新鮮雞蛋" loading="lazy">
+            <div class="gallery-caption"><span>店長 / 橘吉</span><h3>外觀逐盒檢查，<br>一點瑕疵都不放過。</h3></div>
+          </article>
+          <article class="gallery-card gallery-card-offset">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="認真觀察的貓咪店員，負責新鮮巡查" loading="lazy">
+            <div class="gallery-caption"><span>新鮮巡查 / 米米</span><h3>每天第一個到店，<br>迎接新鮮好蛋。</h3></div>
+          </article>
+          <article class="gallery-card gallery-card-wide">
+            <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="細心的貓咪店員，監督雞蛋妥善包裝" loading="lazy">
+            <div class="gallery-caption"><span>包裝小手 / 布丁</span><h3>輕輕放好，<br>讓每盒好蛋平安到家。</h3></div>
+          </article>
+        </div>
+        <p class="gallery-footnote"><span>✳</span> 店員們只負責監督，雞蛋請由人類安心享用。</p>
+      </div>
+    </section>
+
+    <section class="visit section-wrap" id="eggs">
+      <div class="visit-copy">
         <p class="eyebrow">TODAY'S GOOD EGGS</p>
-        <h2>今天的好蛋，<br>店長已經<span class="highlight">挑好了。</span></h2>
-        <p>嚴選新鮮雞蛋，一盒 10 顆。簡單煎、認真煮，讓每天都從一顆好蛋開始。</p>
-        <div class="egg-details"><span>✓ 店長逐顆檢查</span><span>✓ 細心包裝送達</span></div>
-        <div class="buy-row"><div class="price">NT$ <strong>120</strong><span> / 盒</span></div><button class="button button-dark add-to-cart">加入嚴選清單 <span>＋</span></button></div>
-        <p class="small-print">* 示意商品資訊，實際價格與供應依門市公告為準。</p>
+        <h2>今天的好蛋，<br>店長已經<span>挑好了。</span></h2>
+        <p>原野嚴選新鮮雞蛋，一盒 10 顆。簡單煎、認真煮，讓每天都從一顆好蛋開始。</p>
+        <div class="egg-details"><span>✓ 店長逐盒檢查</span><span>✓ 細心包裝送達</span></div>
+        <div class="buy-row">
+          <div class="price">NT$ <strong>120</strong><span> / 盒</span></div>
+          <button class="button button-dark add-to-cart">加入嚴選清單 <span>＋</span></button>
+        </div>
+        <aside class="points-card" aria-label="原野貓掌點數回饋">
+          <div class="points-heading">
+            <span class="points-symbol" aria-hidden="true">🐾</span>
+            <div><span class="points-kicker">YUAN YE REWARDS</span><h3>集滿十點，與喵同樂</h3></div>
+          </div>
+          <p>每消費滿 <strong>NT$120</strong>，集 1 點貓掌點數。</p>
+          <div class="points-track" aria-label="集滿 10 點可兌換獎勵">
+            <span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span>
+            <span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span><span>🐾</span>
+          </div>
+          <p class="points-reward"><strong>集滿 10 點</strong>，免費和貓咪店員玩遊戲，再贈咖啡 1 杯。</p>
+        </aside>
+        <span class="visit-note">* 示意商品資訊，實際價格與供應依門市公告為準。</span>
       </div>
-      <div class="egg-product-art">
-        <div class="product-circle"></div>
-        <span class="product-sparkle">✦</span>
-        <div class="product-box"><div class="box-lid"><span>🐾</span><b>貓咪嚴選</b><small>GOOD EGGS, GOOD DAYS</small></div><div class="box-eggs"><i></i><i></i><i></i><i></i><i></i></div></div>
-        <span class="product-paw">🐾</span>
-        <div class="product-label">10 顆入<br><strong>每日新鮮</strong></div>
-      </div>
+      <figure class="visit-photo">
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&amp;fit=crop&amp;w=1300&amp;q=85" alt="原野店長守在貼有貓掌標籤的雞蛋旁" loading="lazy">
+        <div class="egg-carton" aria-label="一盒十顆雞蛋，每顆都有貓掌標籤">
+          <div class="egg-grid">
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+            <span class="egg-item"><span class="paw-label">🐾</span></span>
+          </div>
+          <span class="carton-caption">原野嚴選・每顆喵掌認證</span>
+        </div>
+        <figcaption>一顆好蛋，開啟喜歡的日常。</figcaption>
+      </figure>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home"><span class="brand-mark">🐾</span><span>貓咪嚴選<span class="brand-small">GOOD EGG, GOOD MEOW</span></span></a>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">原</span><span class="brand-name">原野<span class="brand-caption">GOOD EGGS, GOOD MEOW</span></span></a>
     <p>每一顆好蛋，都有貓咪的認真。</p>
     <a class="back-top" href="#home">回到最上面 ↑</a>
-    <small>© 2025 貓咪嚴選雞蛋・喵喵把關中</small>
+    <small>© 2025 原野・喵喵把關中</small>
   </footer>
   <div class="toast" role="status" aria-live="polite"></div>
 </body>

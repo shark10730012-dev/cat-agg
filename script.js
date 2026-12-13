@@ -20,7 +20,7 @@ const addToCartButton = document.querySelector(".add-to-cart");
 let toastTimeout;
 
 addToCartButton.addEventListener("click", () => {
-  toast.textContent = "喵！已把今日嚴選好蛋加入清單 🐾";
+  toast.textContent = "喵！已把原野嚴選好蛋加入清單。";
   toast.classList.add("is-visible");
   window.clearTimeout(toastTimeout);
   toastTimeout = window.setTimeout(() => {
