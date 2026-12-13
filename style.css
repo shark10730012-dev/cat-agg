@@ -3,14 +3,17 @@
 }
 
 :root {
-  --ink: #292b23;
-  --muted: #77786d;
-  --paper: #f5f2e9;
-  --paper-light: #fbf9f3;
-  --green: #68755b;
-  --green-dark: #394536;
-  --rust: #a76f4f;
-  --line: #ded9cc;
+  --ink: #1b2b49;
+  --muted: #5f6470;
+  --paper: #fff2d6;
+  --paper-light: #fffaf0;
+  --green: #1ca687;
+  --green-dark: #155c70;
+  --rust: #ed5b52;
+  --line: #ecdcc1;
+  --black: #253d78;
+  --red-dark: #ffd54a;
+  --cream-text: #fff8e6;
 }
 
 html {
@@ -355,7 +358,7 @@ p {
 }
 
 .ticker-track b {
-  color: #c5a17e;
+  color: var(--green-dark);
   font-size: 12px;
 }
 
@@ -1927,4 +1930,262 @@ p {
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
   }
+}
+
+:root {
+  color-scheme: light;
+}
+
+.hero {
+  background: var(--black);
+  color: var(--cream-text);
+}
+
+.hero h1,
+.hero-note p {
+  color: var(--cream-text);
+}
+
+.hero-description,
+.hero-note p span {
+  color: #c2c4bc;
+}
+
+.hero-index {
+  color: #aaa99f;
+}
+
+.button-dark,
+.toast {
+  background: var(--green-dark);
+}
+
+.button-dark:hover {
+  background: #087c72;
+}
+
+.ticker {
+  background: var(--red-dark);
+  color: var(--ink);
+}
+
+.ticker-track b {
+  color: var(--green-dark);
+}
+
+.cat-video-section {
+  background: #43c6d6;
+  color: var(--ink);
+}
+
+.trips-section {
+  background: #7050c8;
+  color: var(--cream-text);
+}
+
+.cat-video-section .video-heading h2 {
+  color: var(--ink);
+}
+
+.trips-section .section-heading h2 {
+  color: var(--cream-text);
+}
+
+.cat-video-section .video-heading > p {
+  color: #244b5a;
+}
+
+.trips-section .section-heading > p:last-child {
+  color: #eee8ff;
+}
+
+.cat-video-section .eyebrow {
+  color: #8d342b;
+}
+
+.trips-section .eyebrow {
+  color: #ffe16b;
+}
+
+.video-note {
+  color: #244b5a;
+}
+
+.cat-video-frame figcaption {
+  background: #171918e8;
+  color: var(--cream-text);
+}
+
+.trips-section .sample-disclaimer {
+  color: #eee8ff;
+}
+
+.cats-section {
+  background: var(--black);
+  color: var(--cream-text);
+}
+
+.cats-section .section-heading h2 {
+  color: var(--cream-text);
+}
+
+.cats-section .section-heading .eyebrow {
+  color: #ffe16b;
+}
+
+.cats-section .section-heading > p:last-child,
+.cats-section .gallery-footnote {
+  color: #c5c6be;
+}
+
+.cats-section .gallery-footnote span {
+  color: #ffd54a;
+}
+
+.process-section {
+  background: var(--green-dark);
+  color: var(--cream-text);
+}
+
+.process-section .section-heading h2,
+.process-step h3 {
+  color: var(--cream-text);
+}
+
+.process-section .section-heading > p:last-child,
+.process-step p,
+.process-note {
+  color: #c5cbc3;
+}
+
+.process-section .eyebrow {
+  color: #ffe16b;
+}
+
+.process-step {
+  border-color: #506253;
+}
+
+.process-step:first-child {
+  border-color: #506253;
+}
+
+.step-symbol {
+  border-color: #718574;
+  color: #e9ece5;
+}
+
+.gallery-footnote,
+.section-heading > p:last-child,
+.calendar-heading > p {
+  color: #6b7068;
+}
+
+.reviews-section {
+  background: #fff0b8;
+}
+
+.review-card {
+  border-color: #d9d4c9;
+  background: #fffefa;
+  box-shadow: 0 8px 22px #17201908;
+}
+
+.review-stars {
+  color: var(--rust);
+}
+
+.review-tag {
+  background: #ffe0d3;
+  color: var(--rust);
+}
+
+.review-details strong {
+  color: var(--green-dark);
+}
+
+.calendar-section {
+  background: #c9f1e3;
+}
+
+.week-day {
+  border-color: #d3dbd1;
+  background: #f8faf6;
+}
+
+.week-day p {
+  color: var(--green-dark);
+}
+
+.week-day.closed {
+  border-color: #f1b85a;
+  background: #ffdf9c;
+}
+
+.week-day.closed p,
+.week-day.closed .day-mark {
+  color: var(--rust);
+}
+
+.trips-section .trip-card figcaption strong {
+  color: #fffaf0;
+}
+
+.visit-note {
+  color: #77776e;
+}
+
+.egg-details {
+  color: var(--green);
+}
+
+.points-card {
+  border-color: #8fdac4;
+  background: #dcf6e8;
+}
+
+.points-symbol {
+  background: #ffe274;
+}
+
+.points-heading h3,
+.points-card p strong {
+  color: var(--green-dark);
+}
+
+.points-track span {
+  border-color: #bfccbd;
+  color: var(--rust);
+}
+
+.egg-carton {
+  border-color: #294534;
+  background: #355340;
+}
+
+.egg-grid {
+  background: #243a2d;
+}
+
+.carton-caption {
+  color: #f4ead8;
+}
+
+.site-footer {
+  border-color: #d9d4c9;
+  background: #f2efe7;
+}
+
+.brand-mark {
+  border-color: #55725c;
+}
+
+.header-cta {
+  border-color: var(--red-dark);
+  background: var(--red-dark);
+  color: var(--ink);
+}
+
+.eyebrow-line {
+  background: var(--red-dark);
 }
